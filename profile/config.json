@@ -1,0 +1,51 @@
+{
+  "username": "anphuctran2005",
+  "name": "AN PHUC",
+  "role": "Full-stack C# & TypeScript developer building internal enterprise web apps.",
+  "location": "Tay Ninh, Viet Nam",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "x": 0.17, "y": 0.12, "size": 0.43 }
+  },
+  "about": [
+    { "message": "feat: building Payslip Lookup System integrated with Zalo OA", "date": "Dec 2026" },
+    { "message": "chore: learning ReactJS, Node.js, and Next.js", "date": "this week" },
+    { "message": "feat: shipped internal improvement proposal system to production", "date": "Nov 2026" },
+    { "message": "init: started working as a full-stack developer", "date": "2025" }
+  ],
+  "stack": ["JavaScript", "TypeScript", "ASP.NET Core", "Node.js", "Next.js", "Git", "SQL Server", "MySQL"],
+  "projects": [
+    {
+      "name": "ArmForm-AI",
+      "url": "https://github.com/anphuctran2005/ArmForm-AI",
+      "description": "Web app using camera and MediaPipe to analyze arm exercise movement.",
+      "language": "TypeScript",
+      "tags": ["pose-estimation", "computer-vision", "fitness"]
+    },
+    {
+      "name": "NexivraChat",
+      "url": "https://github.com/anphuctran2005/NexivraChat",
+      "description": "Real-time web chat application hosted on Render with automated keep-warm workflows.",
+      "language": "TypeScript",
+      "tags": ["chat", "render", "github-actions"]
+    },
+    {
+      "name": "FollowCommitGithub",
+      "url": "https://github.com/anphuctran2005/FollowCommitGithub",
+      "description": "Automated workflow tracking and summarizing GitHub commit activity.",
+      "language": "JavaScript",
+      "tags": ["automation", "github-actions", "api"]
+    },
+    {
+      "name": "Windows-Setup-Assistant",
+      "url": "https://github.com/anphuctran2005/Windows-Setup-Assistant",
+      "description": "Windows (WPF, .NET 8) app for batch software installation via WinGet.",
+      "language": "C#",
+      "tags": ["csharp", "windows-setup", "automation"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/anphuctran2005", "icon": "github" },
+    { "label": "anphuctran24@gmail.com", "url": "mailto:anphuctran24@gmail.com", "icon": "email" }
+  ]
+}
