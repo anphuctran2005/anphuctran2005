@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 246 commits (past year), 0 PRs (all time), 0 issues (all time), 4 stars (earned), 8 repos (public)"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: C# 40%, TypeScript 18%, Rust 17%, Python 15%, C++ 4%, Other 6%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 267 commits (past year), 0 PRs (all time), 0 issues (all time), 3 stars (earned), 10 repos (public)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: C# 33%, TypeScript 22%, Rust 21%, Python 13%, Kotlin 3%, Other 8%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions: total contributions 3,136 (Dec 21, 2025 – Dec 25, 2026), current streak 11 days (Dec 15 – Dec 25, 2026), longest streak 20 days (Jun 15 – Jul 4, 2026)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions: total contributions 3,168 (Dec 21, 2025 – Dec 26, 2026), current streak 12 days (Dec 15 – Dec 26, 2026), longest streak 20 days (Jun 15 – Jul 4, 2026)"></picture>
 </p>
 
 <p align="center">
